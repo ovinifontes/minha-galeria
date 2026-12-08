@@ -23,6 +23,28 @@
   .empty { text-align: center; padding: 96px 20px; color: var(--muted); border: 1px dashed #33363c; border-radius: 12px; }
   .empty strong { display: block; color: var(--text); font-size: 1.6rem; margin-bottom: 6px; }
   footer { padding-top: 48px; padding-bottom: 40px; color: var(--muted); font-size: 0.85rem; }
+
+  #estilos { max-width: 1200px; margin: 0 auto; padding: 56px 20px 0; }
+  #estilos > h2 { font-size: 1.8rem; letter-spacing: -0.01em; }
+  .bar { position: sticky; top: 0; z-index: 1; display: flex; gap: 10px; align-items: center; margin: 12px 0 8px; padding: 12px 0; background: var(--bg); color: var(--muted); }
+  .bar span { flex: 1; }
+  .bar button { font: inherit; padding: 6px 14px; border: 0; border-radius: 8px; background: var(--accent); color: #111; cursor: pointer; }
+  .bar button + button { background: #2a2d33; color: var(--text); }
+  .bar button:disabled { opacity: 0.4; cursor: default; }
+  .cat { margin: 36px 0 14px; font-size: 1.15rem; }
+  .cat span { color: var(--accent); margin-right: 6px; }
+  .cat small { color: var(--muted); font-weight: 400; font-size: 0.85rem; margin-left: 8px; }
+  .styles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
+  .styles label { position: relative; display: block; cursor: pointer; }
+  .styles input { position: absolute; opacity: 0; }
+  .styles img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 8px; outline: 3px solid transparent; outline-offset: 2px; background: var(--card); }
+  .styles label:hover img { outline-color: #44474e; }
+  .styles label:has(:focus-visible) img { outline-color: var(--text); }
+  .styles label:has(:checked) img { outline-color: var(--accent); }
+  .styles label:has(:checked)::after { content: "✓"; position: absolute; top: 8px; right: 8px; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #111; font-weight: 700; text-align: center; line-height: 26px; }
+  .styles .nm { display: block; margin-top: 8px; font-weight: 600; font-size: 0.95rem; }
+  .styles .sub { display: block; color: var(--muted); font-size: 0.8rem; }
+  .styles .sub a { color: var(--muted); }
 </style>
 </head>
 <body>
@@ -31,10 +53,54 @@
   <p id="subtitle"></p>
 </header>
 <main id="films" class="grid" aria-live="polite"></main>
+<section id="estilos" aria-labelledby="h-estilos">
+  <h2 id="h-estilos">Estilos</h2>
+  <div class="bar"><span id="sel" aria-live="polite"></span><button id="copy" type="button">Copiar nomes</button><button id="clear" type="button">Limpar</button></div>
+  <div id="cats"></div>
+</section>
 <footer id="footer"></footer>
 <script>
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-  const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+  const mmss = s => { const t = Math.round(s); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`; };
+
+  // Style catalog (estilos.json, from lemo-opuscar/styleboard/catalog.json). Thumbnails and demo pages come from the official site.
+  // ponytail: hotlinked thumbnails, copy them into the repo if the official site ever moves.
+  const OPUS = 'https://lemomo-ai.github.io/lemo-opuscar/';
+  const KEY = 'estilos-selecionados';
+  fetch('estilos.json').then(r => r.json()).then(styles => {
+    const sel = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
+    const box = document.getElementById('cats'), out = document.getElementById('sel');
+    const copy = document.getElementById('copy'), clear = document.getElementById('clear');
+    const cats = [...new Set(styles.map(s => s.cat))];
+    box.innerHTML = cats.map((c, i) => {
+      const group = styles.filter(s => s.cat === c);
+      return `<h3 class="cat"><span>${String(i + 1).padStart(2, '0')}</span>${esc(c)}<small>${group.length} estilos</small></h3>
+      <ul class="styles">${group.map(s => `
+        <li>
+          <label>
+            <input type="checkbox" value="${esc(s.slug)}"${sel.has(s.slug) ? ' checked' : ''}>
+            <img src="${OPUS}media/thumb/${esc(s.slug)}-480.webp" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <span class="nm">${esc(s.name)}</span>
+          </label>
+          <span class="sub">${esc(s.film)} · ${mmss(s.dur)} · <a href="${OPUS}styles/${esc(s.slug)}/" target="_blank" rel="noopener">ver demo ↗</a></span>
+        </li>`).join('')}</ul>`;
+    }).join('');
+
+    const names = () => styles.filter(s => sel.has(s.slug)).map(s => s.name);
+    const update = () => {
+      const n = names();
+      out.textContent = n.length ? `${n.length} selecionado${n.length > 1 ? 's' : ''}: ${n.join(', ')}` : 'Clique nas imagens para selecionar estilos.';
+      copy.disabled = clear.disabled = !n.length;
+      localStorage.setItem(KEY, JSON.stringify([...sel]));
+    };
+    box.addEventListener('change', e => { e.target.checked ? sel.add(e.target.value) : sel.delete(e.target.value); update(); });
+    clear.onclick = () => { sel.clear(); box.querySelectorAll('input:checked').forEach(i => { i.checked = false; }); update(); };
+    copy.onclick = () => navigator.clipboard.writeText(names().join(', ')).then(() => {
+      copy.textContent = 'Copiado!';
+      setTimeout(() => { copy.textContent = 'Copiar nomes'; }, 1500);
+    });
+    update();
+  });
 
   Promise.all([fetch('site.json').then(r => r.json()), fetch('films.json').then(r => r.json())]).then(([site, films]) => {
     document.title = site.title;

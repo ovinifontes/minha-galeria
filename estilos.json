@@ -1,0 +1,794 @@
+[
+ {
+  "num": "01",
+  "slug": "caption-news",
+  "name": "Caption News",
+  "cat": "Edit & Documentary",
+  "film": "The Bee Ledger",
+  "dur": 59.5
+ },
+ {
+  "num": "02",
+  "slug": "newsreel",
+  "name": "1920s Newsreel",
+  "cat": "Edit & Documentary",
+  "film": "Knock-Knee Alert",
+  "dur": 54.6
+ },
+ {
+  "num": "03",
+  "slug": "countdown",
+  "name": "Live Countdown Split-screen",
+  "cat": "Edit & Documentary",
+  "film": "Counting Itself Down",
+  "dur": 59.5
+ },
+ {
+  "num": "04",
+  "slug": "city-symphony",
+  "name": "City Symphony",
+  "cat": "Edit & Documentary",
+  "film": "One Day in New York",
+  "dur": 52.0
+ },
+ {
+  "num": "05",
+  "slug": "visual-investigation",
+  "name": "Visual Investigation",
+  "cat": "Edit & Documentary",
+  "film": "The Hindenburg: Four Minutes, 32 Seconds",
+  "dur": 60.0
+ },
+ {
+  "num": "06",
+  "slug": "kino-montage",
+  "name": "Constructivist Montage",
+  "cat": "Edit & Documentary",
+  "film": "410 Days",
+  "dur": 60.0
+ },
+ {
+  "num": "07",
+  "slug": "telestrator",
+  "name": "Sports Telestrator",
+  "cat": "Edit & Documentary",
+  "film": "Freeze Frame",
+  "dur": 54.4
+ },
+ {
+  "num": "08",
+  "slug": "news-package",
+  "name": "Broadcast News Package",
+  "cat": "Edit & Documentary",
+  "film": "The Week in AI",
+  "dur": 53.5
+ },
+ {
+  "num": "09",
+  "slug": "crayon-book",
+  "name": "Crayon Picture Book",
+  "cat": "Painting & Illustration",
+  "film": "The Moon Can't Sleep",
+  "dur": 52.0
+ },
+ {
+  "num": "10",
+  "slug": "watercolor",
+  "name": "Watercolor Brush",
+  "cat": "Painting & Illustration",
+  "film": "Follow the Rain",
+  "dur": 113.6
+ },
+ {
+  "num": "11",
+  "slug": "impasto",
+  "name": "Impasto Oil Painting",
+  "cat": "Painting & Illustration",
+  "film": "The Colour of Rain",
+  "dur": 39.7
+ },
+ {
+  "num": "12",
+  "slug": "urban-sketch",
+  "name": "Urban Sketch · Pen & Wash",
+  "cat": "Painting & Illustration",
+  "film": "Where the Wind Went",
+  "dur": 33.4
+ },
+ {
+  "num": "13",
+  "slug": "colored-pencil",
+  "name": "Colored-Pencil Science Illustration",
+  "cat": "Painting & Illustration",
+  "film": "The Other Half",
+  "dur": 50.8
+ },
+ {
+  "num": "14",
+  "slug": "one-line",
+  "name": "One-line Drawing",
+  "cat": "Sketch & Board",
+  "film": "The Line That Never Lifted",
+  "dur": 47.5
+ },
+ {
+  "num": "15",
+  "slug": "whiteboard",
+  "name": "Whiteboard Explainer",
+  "cat": "Sketch & Board",
+  "film": "Einstein in Your Pocket",
+  "dur": 111.0
+ },
+ {
+  "num": "16",
+  "slug": "chalkboard",
+  "name": "Chalkboard",
+  "cat": "Sketch & Board",
+  "film": "The Story of Chinese Characters",
+  "dur": 49.3
+ },
+ {
+  "num": "17",
+  "slug": "sketchnote",
+  "name": "Sketchnote",
+  "cat": "Sketch & Board",
+  "film": "How Bees Make Honey",
+  "dur": 51.0
+ },
+ {
+  "num": "18",
+  "slug": "stick-explainer",
+  "name": "Stick-figure Explainer",
+  "cat": "Sketch & Board",
+  "film": "Six Hands Away",
+  "dur": 52.0
+ },
+ {
+  "num": "19",
+  "slug": "ipad-sketch",
+  "name": "Tablet Sketch Explainer",
+  "cat": "Sketch & Board",
+  "film": "From Cherry to Cup",
+  "dur": 51.0
+ },
+ {
+  "num": "20",
+  "slug": "marker-paper",
+  "name": "Marker on Paper",
+  "cat": "Sketch & Board",
+  "film": "How Far Can You See?",
+  "dur": 52.0
+ },
+ {
+  "num": "21",
+  "slug": "ink-wash",
+  "name": "Chinese Ink Wash",
+  "cat": "Traditional Crafts",
+  "film": "The Swordsman and the River",
+  "dur": 48.0
+ },
+ {
+  "num": "22",
+  "slug": "shadow-puppet",
+  "name": "Shadow Puppetry",
+  "cat": "Traditional Crafts",
+  "film": "Hou Yi Shoots the Suns",
+  "dur": 54.4
+ },
+ {
+  "num": "23",
+  "slug": "ukiyoe",
+  "name": "Ukiyo-e",
+  "cat": "Traditional Crafts",
+  "film": "Toward the Mountain",
+  "dur": 44.0
+ },
+ {
+  "num": "24",
+  "slug": "papercut-red",
+  "name": "Red Paper-cut",
+  "cat": "Traditional Crafts",
+  "film": "Nian Comes to Town",
+  "dur": 49.0
+ },
+ {
+  "num": "25",
+  "slug": "paper-lantern",
+  "name": "Paper-cut Lightbox",
+  "cat": "Traditional Crafts",
+  "film": "The Last Night Train",
+  "dur": 51.0
+ },
+ {
+  "num": "26",
+  "slug": "stained-glass",
+  "name": "Stained Glass",
+  "cat": "Traditional Crafts",
+  "film": "The Dragon of the East Window",
+  "dur": 56.5
+ },
+ {
+  "num": "27",
+  "slug": "gilded-illumination",
+  "name": "Gilded Illumination",
+  "cat": "Traditional Crafts",
+  "film": "Borrowed Light",
+  "dur": 46.8
+ },
+ {
+  "num": "28",
+  "slug": "risograph",
+  "name": "Risograph Print",
+  "cat": "Print & Printmaking",
+  "film": "Sunday Ride",
+  "dur": 40.0
+ },
+ {
+  "num": "29",
+  "slug": "halftone-dossier",
+  "name": "Halftone Dossier",
+  "cat": "Print & Printmaking",
+  "film": "Case File: Chubby",
+  "dur": 30.0
+ },
+ {
+  "num": "30",
+  "slug": "woodcut",
+  "name": "Woodcut Print",
+  "cat": "Print & Printmaking",
+  "film": "The Bell Founder",
+  "dur": 58.5
+ },
+ {
+  "num": "31",
+  "slug": "engraving",
+  "name": "Copperplate Engraving",
+  "cat": "Print & Printmaking",
+  "film": "The Honeybee, Plate VII",
+  "dur": 40.0
+ },
+ {
+  "num": "32",
+  "slug": "silkscreen-poster",
+  "name": "Silkscreen Travel Poster",
+  "cat": "Print & Printmaking",
+  "film": "The Long Way Home",
+  "dur": 50.0
+ },
+ {
+  "num": "33",
+  "slug": "printed-long-take",
+  "name": "Scratchboard Long Take",
+  "cat": "Print & Printmaking",
+  "film": "Thirty-Three Cranes",
+  "dur": 60.0
+ },
+ {
+  "num": "34",
+  "slug": "pop-art",
+  "name": "Pop Art",
+  "cat": "Print & Printmaking",
+  "film": "The Same Banana",
+  "dur": 52.0
+ },
+ {
+  "num": "35",
+  "slug": "vintage-collage",
+  "name": "Vintage Engraving Collage",
+  "cat": "Print & Printmaking",
+  "film": "The Inverted Jenny",
+  "dur": 52.0
+ },
+ {
+  "num": "36",
+  "slug": "swiss-motion",
+  "name": "Swiss Motion Graphics",
+  "cat": "Graphic & Type",
+  "film": "Five Rules for a Poster",
+  "dur": 44.0
+ },
+ {
+  "num": "37",
+  "slug": "spy-titles",
+  "name": "60s Spy Title Sequence",
+  "cat": "Graphic & Type",
+  "film": "The Velvet Cipher",
+  "dur": 44.1
+ },
+ {
+  "num": "38",
+  "slug": "art-deco",
+  "name": "Art Deco",
+  "cat": "Graphic & Type",
+  "film": "Midnight at the Starlight Hotel",
+  "dur": 58.4
+ },
+ {
+  "num": "39",
+  "slug": "pictogram-motion",
+  "name": "Pictogram Motion",
+  "cat": "Graphic & Type",
+  "film": "Left Behind",
+  "dur": 50.0
+ },
+ {
+  "num": "40",
+  "slug": "bauhaus-shapes",
+  "name": "Bauhaus Shapes",
+  "cat": "Graphic & Type",
+  "film": "COMPOUND",
+  "dur": 52.0
+ },
+ {
+  "num": "41",
+  "slug": "flat-space-explainer",
+  "name": "Scale Zoom Explainer",
+  "cat": "Graphic & Type",
+  "film": "The Long Way Down",
+  "dur": 52.0
+ },
+ {
+  "num": "42",
+  "slug": "text-flash-cuts",
+  "name": "Text Flash Cuts",
+  "cat": "Graphic & Type",
+  "film": "Behind You",
+  "dur": 46.2
+ },
+ {
+  "num": "43",
+  "slug": "silhouette-rhythm",
+  "name": "Silhouette Rhythm",
+  "cat": "Graphic & Type",
+  "film": "Half a Beat",
+  "dur": 49.0
+ },
+ {
+  "num": "44",
+  "slug": "blueprint",
+  "name": "Blueprint",
+  "cat": "Line Diagrams",
+  "film": "Patent Pending: The Cloud Catcher",
+  "dur": 46.7
+ },
+ {
+  "num": "45",
+  "slug": "iso-infographic",
+  "name": "Isometric Infographic",
+  "cat": "Line Diagrams",
+  "film": "From Bean to Cup",
+  "dur": 58.8
+ },
+ {
+  "num": "46",
+  "slug": "teardown",
+  "name": "Exploded Teardown",
+  "cat": "Line Diagrams",
+  "film": "21 Keys, Opened",
+  "dur": 38.8
+ },
+ {
+  "num": "47",
+  "slug": "hardcore-info",
+  "name": "Line-Art Cutaway",
+  "cat": "Line Diagrams",
+  "film": "Where Is Your Phone's Antenna?",
+  "dur": 52.0
+ },
+ {
+  "num": "48",
+  "slug": "precise-mechanism",
+  "name": "Color-Coded Mechanism",
+  "cat": "Line Diagrams",
+  "film": "Three Systems Keep the Time",
+  "dur": 52.0
+ },
+ {
+  "num": "49",
+  "slug": "instruction-manual",
+  "name": "Instruction Manual Art",
+  "cat": "Line Diagrams",
+  "film": "Step Ten",
+  "dur": 50.6
+ },
+ {
+  "num": "50",
+  "slug": "pen-plotter",
+  "name": "Pen Plotter",
+  "cat": "Line Diagrams",
+  "film": "8848.86",
+  "dur": 49.9
+ },
+ {
+  "num": "51",
+  "slug": "assembly-line-diagram",
+  "name": "Assembly-Line Diagram",
+  "cat": "Line Diagrams",
+  "film": "The Disassembly Line",
+  "dur": 54.9
+ },
+ {
+  "num": "52",
+  "slug": "rubber-hose",
+  "name": "1930s Rubber Hose Cartoon",
+  "cat": "Cartoons",
+  "film": "Coffee Cup Chase",
+  "dur": 50.0
+ },
+ {
+  "num": "53",
+  "slug": "cel-anime-80s",
+  "name": "80s Cel Anime",
+  "cat": "Cartoons",
+  "film": "City Lights, 1987",
+  "dur": 59.0
+ },
+ {
+  "num": "54",
+  "slug": "scifi-toon",
+  "name": "Sci-Fi Sitcom Toon",
+  "cat": "Cartoons",
+  "film": "Coffee Run",
+  "dur": 57.5
+ },
+ {
+  "num": "55",
+  "slug": "midcentury-toon",
+  "name": "Mid-century Cartoon",
+  "cat": "Cartoons",
+  "film": "Meet Pip",
+  "dur": 40.0
+ },
+ {
+  "num": "56",
+  "slug": "comic-history",
+  "name": "Comic History Cartoon",
+  "cat": "Cartoons",
+  "film": "One Piece of Paper",
+  "dur": 51.0
+ },
+ {
+  "num": "57",
+  "slug": "manga-panels",
+  "name": "Manga Panels",
+  "cat": "Cartoons",
+  "film": "KOMA ONE: Thirty Frames a Second",
+  "dur": 48.0
+ },
+ {
+  "num": "58",
+  "slug": "pixel-rpg",
+  "name": "16-bit Pixel RPG",
+  "cat": "Games",
+  "film": "The Last Save Point",
+  "dur": 54.5
+ },
+ {
+  "num": "59",
+  "slug": "hd-2d",
+  "name": "2.5D Pixel Art",
+  "cat": "Games",
+  "film": "The Lampbearer",
+  "dur": 76.5
+ },
+ {
+  "num": "60",
+  "slug": "microgame",
+  "name": "Microgame Frenzy",
+  "cat": "Games",
+  "film": "Five-Second Astronaut",
+  "dur": 59.8
+ },
+ {
+  "num": "61",
+  "slug": "game-show",
+  "name": "Rhythm Game Show",
+  "cat": "Games",
+  "film": "Rhythm of AI, 1997 → 2026",
+  "dur": 148.8
+ },
+ {
+  "num": "62",
+  "slug": "ascii-crt",
+  "name": "CRT ASCII Terminal",
+  "cat": "Film & Tape",
+  "film": "Tranquility.log",
+  "dur": 59.8
+ },
+ {
+  "num": "63",
+  "slug": "silent-film",
+  "name": "1920s Silent Film",
+  "cat": "Film & Tape",
+  "film": "The Runaway Loaf",
+  "dur": 54.2
+ },
+ {
+  "num": "64",
+  "slug": "backrooms",
+  "name": "Liminal Found Footage",
+  "cat": "Film & Tape",
+  "film": "Night Shift Orientation",
+  "dur": 59.7
+ },
+ {
+  "num": "65",
+  "slug": "scratch-film",
+  "name": "Scratch Film",
+  "cat": "Film & Tape",
+  "film": "The Night Climb",
+  "dur": 52.0
+ },
+ {
+  "num": "66",
+  "slug": "double-exposure",
+  "name": "Double Exposure",
+  "cat": "Film & Tape",
+  "film": "Mountains and Seas",
+  "dur": 50.5
+ },
+ {
+  "num": "67",
+  "slug": "dark-keynote",
+  "name": "Dark Tech Keynote",
+  "cat": "Screens & Interfaces",
+  "film": "Room to Think",
+  "dur": 42.0
+ },
+ {
+  "num": "68",
+  "slug": "living-screencast",
+  "name": "Mascot Screencast",
+  "cat": "Screens & Interfaces",
+  "film": "Clawd Moves In",
+  "dur": 59.4
+ },
+ {
+  "num": "69",
+  "slug": "hologram-hud",
+  "name": "Sci-fi Hologram HUD",
+  "cat": "Screens & Interfaces",
+  "film": "Volt · Spec Scan",
+  "dur": 39.0
+ },
+ {
+  "num": "70",
+  "slug": "desktop-flythrough",
+  "name": "Tabletop App Flythrough",
+  "cat": "Screens & Interfaces",
+  "film": "Before the Ding",
+  "dur": 60.0
+ },
+ {
+  "num": "71",
+  "slug": "spreadsheet",
+  "name": "Spreadsheet Film",
+  "cat": "Screens & Interfaces",
+  "film": "The Hidden Column",
+  "dur": 52.0
+ },
+ {
+  "num": "72",
+  "slug": "one-bit-dither",
+  "name": "1-bit Dither",
+  "cat": "Screens & Interfaces",
+  "film": "The Moon's Fax",
+  "dur": 50.0
+ },
+ {
+  "num": "73",
+  "slug": "circuit-board",
+  "name": "Circuit Board",
+  "cat": "Light & Lines",
+  "film": "Seven Milliseconds",
+  "dur": 60.0
+ },
+ {
+  "num": "74",
+  "slug": "firefly-pointillism",
+  "name": "Firefly Pointillism",
+  "cat": "Light & Lines",
+  "film": "Shine Back",
+  "dur": 50.6
+ },
+ {
+  "num": "75",
+  "slug": "flow-field",
+  "name": "Flow-field Wind Lines",
+  "cat": "Light & Lines",
+  "film": "Typhoon Yagi over Qiongzhou",
+  "dur": 52.0
+ },
+ {
+  "num": "76",
+  "slug": "oscilloscope-math",
+  "name": "Oscilloscope Math",
+  "cat": "Light & Lines",
+  "film": "The Gibbs Phenomenon",
+  "dur": 51.1
+ },
+ {
+  "num": "77",
+  "slug": "neon-tubes",
+  "name": "Neon Tubes",
+  "cat": "Light & Lines",
+  "film": "Midnight Snack",
+  "dur": 48.0
+ },
+ {
+  "num": "78",
+  "slug": "brick-toy",
+  "name": "Brick Toy",
+  "cat": "3D & Miniature",
+  "film": "Rocket from Spare Parts",
+  "dur": 54.0
+ },
+ {
+  "num": "79",
+  "slug": "paper-popup",
+  "name": "Paper Pop-up Book",
+  "cat": "3D & Miniature",
+  "film": "Pip's Paper Adventure",
+  "dur": 133.0
+ },
+ {
+  "num": "80",
+  "slug": "tilt-shift",
+  "name": "Tilt-Shift Miniature",
+  "cat": "3D & Miniature",
+  "film": "Toy Town Rush Hour",
+  "dur": 38.0
+ },
+ {
+  "num": "81",
+  "slug": "lowpoly-island",
+  "name": "Low-poly Isometric Island",
+  "cat": "3D & Miniature",
+  "film": "The Island That Grew",
+  "dur": 53.0
+ },
+ {
+  "num": "82",
+  "slug": "glass-product",
+  "name": "Glass Product Render",
+  "cat": "3D & Miniature",
+  "film": "Aura — Hear the Light",
+  "dur": 32.0
+ },
+ {
+  "num": "83",
+  "slug": "memphis-diorama",
+  "name": "Memphis Diorama",
+  "cat": "3D & Miniature",
+  "film": "Four Seasons in Pomelo Town",
+  "dur": 45.0
+ },
+ {
+  "num": "84",
+  "slug": "isometric-picture-book",
+  "name": "Isometric People Scene",
+  "cat": "3D & Miniature",
+  "film": "Seventy-Two Seats",
+  "dur": 59.8
+ },
+ {
+  "num": "85",
+  "slug": "crayon-world",
+  "name": "Crayon World 3D",
+  "cat": "3D & Miniature",
+  "film": "The Butterfly",
+  "dur": 64.5
+ },
+ {
+  "num": "86",
+  "slug": "satellite-briefing",
+  "name": "Satellite Briefing",
+  "cat": "Instruments & Evidence",
+  "film": "The Map Still Says Sea",
+  "dur": 37.8
+ },
+ {
+  "num": "87",
+  "slug": "briefing-board",
+  "name": "Engineering Briefing Board",
+  "cat": "Instruments & Evidence",
+  "film": "The Ship Decides",
+  "dur": 40.0
+ },
+ {
+  "num": "88",
+  "slug": "lidar-survey",
+  "name": "LiDAR Survey",
+  "cat": "Instruments & Evidence",
+  "film": "The Fields Under the Forest",
+  "dur": 40.0
+ },
+ {
+  "num": "89",
+  "slug": "microscope",
+  "name": "Under the Microscope",
+  "cat": "Instruments & Evidence",
+  "film": "Measured Blue",
+  "dur": 39.5
+ },
+ {
+  "num": "90",
+  "slug": "archive-lighttable",
+  "name": "Archive Light Table",
+  "cat": "Instruments & Evidence",
+  "film": "Two Seconds Short",
+  "dur": 40.0
+ },
+ {
+  "num": "91",
+  "slug": "security-xray",
+  "name": "Security X-ray",
+  "cat": "Instruments & Evidence",
+  "film": "Night Shift at Lane 3",
+  "dur": 51.9
+ },
+ {
+  "num": "92",
+  "slug": "dark-documentary",
+  "name": "Radar Sweep Documentary",
+  "cat": "Instruments & Evidence",
+  "film": "Catching the Moon",
+  "dur": 52.0
+ },
+ {
+  "num": "93",
+  "slug": "thermal-camera",
+  "name": "Thermal Camera",
+  "cat": "Instruments & Evidence",
+  "film": "A Building on a Winter Night",
+  "dur": 49.0
+ },
+ {
+  "num": "94",
+  "slug": "dataviz",
+  "name": "Data Storytelling",
+  "cat": "Data & Maps",
+  "film": "A Hundred Summers",
+  "dur": 50.0
+ },
+ {
+  "num": "95",
+  "slug": "white-model",
+  "name": "Projection-Mapped Model",
+  "cat": "Data & Maps",
+  "film": "How a Flattened City Grew Back",
+  "dur": 40.0
+ },
+ {
+  "num": "96",
+  "slug": "data-physical",
+  "name": "Data Physicalization",
+  "cat": "Data & Maps",
+  "film": "Two Spirals",
+  "dur": 39.4
+ },
+ {
+  "num": "97",
+  "slug": "transit-map",
+  "name": "Transit Map",
+  "cat": "Data & Maps",
+  "film": "6 Kilometres",
+  "dur": 47.0
+ },
+ {
+  "num": "98",
+  "slug": "map-explainer",
+  "name": "3D Map Explainer",
+  "cat": "Data & Maps",
+  "film": "Strait of Hormuz",
+  "dur": 52.0
+ },
+ {
+  "num": "99",
+  "slug": "pip-simulation",
+  "name": "Blob Simulation",
+  "cat": "Data & Maps",
+  "film": "Is Faster Better?",
+  "dur": 52.0
+ }
+]

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minha Galeria</title>
+<style>
+  :root { color-scheme: dark; --bg: #111214; --card: #1b1d21; --text: #ececec; --muted: #9a9ca3; --accent: #f2b53c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header, main, footer { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+  header { padding-top: 56px; padding-bottom: 32px; }
+  h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: -0.02em; }
+  header p { margin: 8px 0 0; color: var(--muted); font-size: 1.1rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+  article { background: var(--card); border-radius: 12px; overflow: hidden; }
+  video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+  article div { padding: 14px 16px 18px; }
+  h2 { margin: 0; font-size: 1.15rem; }
+  .meta { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+  .meta b { color: var(--accent); font-weight: 600; }
+  .desc { margin: 8px 0 0; font-size: 0.95rem; }
+  .empty { text-align: center; padding: 96px 20px; color: var(--muted); border: 1px dashed #33363c; border-radius: 12px; }
+  .empty strong { display: block; color: var(--text); font-size: 1.6rem; margin-bottom: 6px; }
+  footer { padding-top: 48px; padding-bottom: 40px; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Minha Galeria</h1>
+  <p id="subtitle"></p>
+</header>
+<main id="films" class="grid" aria-live="polite"></main>
+<footer id="footer"></footer>
+<script>
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+
+  Promise.all([fetch('site.json').then(r => r.json()), fetch('films.json').then(r => r.json())]).then(([site, films]) => {
+    document.title = site.title;
+    document.getElementById('title').textContent = site.title;
+    document.getElementById('subtitle').textContent = site.subtitle || '';
+    document.getElementById('footer').textContent = site.footer || '';
+    const main = document.getElementById('films');
+    if (!films.length) {
+      main.classList.remove('grid');
+      main.innerHTML = '<p class="empty"><strong>Em breve</strong>Os primeiros filmes estão sendo produzidos.</p>';
+      return;
+    }
+    // newest first
+    main.innerHTML = films.slice().reverse().map(f => `
+      <article>
+        <video controls preload="none" playsinline poster="${esc(f.poster)}" src="${esc(f.video)}" aria-label="${esc(f.title)}"></video>
+        <div>
+          <h2>${esc(f.title)}</h2>
+          <p class="meta"><b>${esc(f.style)}</b> · ${mmss(f.duration)}</p>
+          ${f.description ? `<p class="desc">${esc(f.description)}</p>` : ''}
+        </div>
+      </article>`).join('');
+  });
+</script>
+</body>
+</html>
